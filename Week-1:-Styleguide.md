@@ -9,16 +9,16 @@ This is a style guide research looking into different dating websites.
 ### Elements
 
 When comparing different dating websites with each other I saw the pattern of using rounded shapes, probably to come across as more friendly and soft.
-![form-explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/relatedImages/1.png)
+![form-explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/Rookie-mistakes/relatedImages/1.png)
 
 Color choices are varied, but commonly it's a use of soft tones of blue (not light blue) and red (near pink tones). This is a contrast of color that works well, depicting gender coming together.
-![color-Explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/relatedImages/2.png)
+![color-Explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/Rookie-mistakes/relatedImages/2.png)
 
 The logos usually depict fun was to combine two elements, communicating union to the eyes. Further more the logos follow on the same trend as the the color choices, but then siding with only one color.
-![logo-Explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/relatedImages/3.png)
+![logo-Explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/Rookie-mistakes/relatedImages/3.png)
 
 My idea for tackling this project so far is to combine two shades of blue and pink in round shapes.
-![own-style-Explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/relatedImages/4.png)
+![own-style-Explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/Rookie-mistakes/relatedImages/4.png)
 
 Sources:
 
