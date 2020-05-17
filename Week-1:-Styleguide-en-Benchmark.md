@@ -7,19 +7,19 @@ Mynor "Mynoir" Lobos, Class 201, Tech 5
 ### User Intentions
 
 **Tinder**
-* *Looking for a date
-*Looking for a relationship
+* Looking for a date
+* Looking for a relationship
 
 **Happn**
-*Person looking for person
-*Looking for a relationship
+* Person looking for person
+* Looking for a relationship
 
 **Lexa**
-\*Looking for a date
+* Looking for a date
 
 **Pepper**
-\*Person looking for person
-\*Looking for a date
+* Person looking for person
+* Looking for a date
 
 ### User Search
 
@@ -48,57 +48,57 @@ Mynor "Mynoir" Lobos, Class 201, Tech 5
 ### User Actions
 
 **Tinder**
-registering
-fill profile
-searching
-upgrade account (get extras)
-chatting
+* registering
+* fill profile
+* searching
+* upgrade account (get extras)
+* chatting
 
 **Happn**
-registering
-fill profile
-searching
-upgrade account (get extras)
-chatting
-voice-memo sturen
+* registering
+* fill profile
+* searching
+* upgrade account (get extras)
+* chatting
+* voice-memo sturen
 
 **Lexa**
-registering
-fill profile
-searching
-upgrade account (get extras)
-chatting
-singles events
+* registering
+* fill profile
+* searching
+* upgrade account (get extras)
+* chatting
+* singles events
 
 **Pepper**
-registering
-fill profile
-searching
-upgrade account (get extras)
-chatting
+* registering
+* fill profile
+* searching
+* upgrade account (get extras)
+* chatting
 
 ### Playful User interactions
 
 **Tinder**
-Like and dislike a person
-Super like a person letting them know you like them
+* Like and dislike a person
+* Super like a person letting them know you like them
 
 **Happn**
-Pass eachother by
-Like eachother
-Send voicememos
-Daily Crush-guessing game
+* Pass eachother by
+* Like eachother
+* Send voicememos
+* Daily Crush-guessing game
 
 **Lexa**
-Liking a person's collage
+* Liking a person's collage
 
 **Pepper**
-foto's en video's
+* foto's en video's
 
 
 ## Style
 
-This is a style guide research looking into different dating websites.
+* This is a style guide research looking into different dating websites.
 
 ### Elements
 
