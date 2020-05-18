@@ -13,4 +13,4 @@ a nice conversation interaction, hoping
 I match with someone I like.
 
 So I can meet new people and feel some sort
-of a connection from. ](https://github.com/Mynorloops/dating-feature/blob/master/research/Job-Story-Slides.png)
+of a connection from. ](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/research/Job-Story-Slides.png)
