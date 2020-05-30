@@ -103,7 +103,7 @@ Mynor "Mynoir" Lobos, Class 201, Tech 5
 ### Elements
 
 When comparing different dating websites with each other I saw the pattern of using rounded shapes, probably to come across as more friendly and soft.
-![form-explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/Rookie-mistakes/relatedImages/1.png)
+![form-explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/playground/relatedImages/1.png)
 
 Color choices are varied, but commonly it's a use of soft tones of blue (not light blue) and red (near pink tones). This is a contrast of color that works well, depicting gender coming together.
 ![color-Explanation](https://raw.githubusercontent.com/Mynorloops/dating-feature/master/Rookie-mistakes/relatedImages/2.png)
