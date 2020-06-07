@@ -10,3 +10,22 @@ The **user** can get a **question** and **answer** it.
 * So there must be a user
 * A question must be present in a data base
 * An answer can be used as input.
+
+
+***
+
+MoSCoW:
+
+### Musts:
+* Answers should be saved to a user
+* questions should be saved
+
+### Should:
+* The user should be able to answer the question by simply tapping the input field and entering their answer.
+* The user should be able to send it at the click/tap of a button.
+
+### Could:
+* The user could use compare their answers to other users.
+
+### Would:
+* The user would have a higher chance to match with the other person, based on their comparison.
