@@ -1,4 +1,9 @@
 # Front-end Development
 * Progressive Enhancement
-* Chapter 15 and 18
+* Chapters 15 and 18
+* Looping
+* Higher Order Functions
+* Prototypes
+* Hoisting
+* Closures
 * PE in my feature
