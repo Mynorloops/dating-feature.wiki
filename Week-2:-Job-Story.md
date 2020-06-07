@@ -1,4 +1,4 @@
-## Style
+## Style Guide
 
 * This is a style guide research looking into different dating websites.
 
