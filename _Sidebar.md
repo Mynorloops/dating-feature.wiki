@@ -3,6 +3,7 @@
 * [Handling Events](https://github.com/Mynorloops/dating-feature/wiki/Handling-Events-Chapter-15)
 * [Looping]()
 * Higher Order Functions
+* Context
 * Prototypes
 * Hoisting
 * Closures
