@@ -12,7 +12,10 @@ What hoisting make the document see:
 
 ## Closure: Code Catharsis
 
+A closure is a feature that gives a (inner) function within a (outer) function access to the enclosed local scope of said (outer) function.
+It's created the moment the inner function is created and and serves to give access to values within itself, within the local scope of the parent function and the globally available values.
 
 
 ### Source
+* Ram, P. (2019, 29 augustus). A simple guide to help you understand closures in JavaScript. Geraadpleegd op 20 juni 2020, van https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
 * Hoisting. (2019, 23 maart). Geraadpleegd op 20 juni 2020, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
